@@ -32,6 +32,7 @@ This repository is a preview. It contains documentation only.
 - Publish checklist
 - Rebindable shortcuts with Studio conflict warnings
 - English and Turkish UI
+- Editable curve editor: six tangent modes, box select, zoom/pan, exact export
 
 ## Roadmap
 
@@ -47,7 +48,7 @@ Everything below is planned. Nothing has shipped yet. P0 is in progress.
 - [ ] Localization infrastructure and a language picker
 
 ### P1 — Core animation tools
-- [ ] Editable graph editor with tangent handles, zoom and pan
+- [x] Editable graph editor with tangent handles, zoom and pan
 - [ ] Euler rotation mode and Euler filter
 - [x] Tween Machine slider
 - [ ] Push, Relax and a spacing in-betweener
@@ -162,6 +163,10 @@ English and Turkish are planned as complete from P0. The other languages are pla
 ## Screenshots
 
 Screenshots will be added once the first build is ready.
+
+## Credits
+
+Promo video: music "Little Tricks" by GreenRocketAudio and sound effects from Pixabay, used under the Pixabay Content License.
 
 ## Source code
 
