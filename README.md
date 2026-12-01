@@ -1,13 +1,37 @@
 # FroAnimator
 
+[![FroAnimator promo video](media/poster.png)](media/froanimator-promo.mp4)
+
+[Watch the 50-second promo](media/froanimator-promo.mp4)
+
 **Status: In development — not yet released**
 
-FroAnimator is a Roblox Studio plugin for keyframe animation of Motor6D rigs. The goal is a Blender-style workflow inside Studio: editable F-curves, in-betweening tools, layers, a pose library, IK, procedural motion, animated items such as swords, and animation events that drive VFX.
+Planned price: $4.99 on the Creator Store
+
+FroAnimator is a Roblox Studio plugin for keyframe animation of Motor6D rigs. The goal is a fast, affordable animation workflow inside Studio, for learners and pros: editable F-curves, in-betweening tools, layers, a pose library, IK, procedural motion, animated items such as swords, and animation events that drive VFX.
 
 - **Rigs:** R15 and R6 are first-class. Custom Motor6D rigs can be keyed and exported and can use every generic tool, but IK, mirroring, retargeting and the procedural presets are not tuned for them.
 - **Planned distribution:** Roblox Creator Store.
 
 This repository is a preview. It contains documentation only.
+
+## Built so far
+
+- In-between slider plus push/relax
+- Euler filter and curve cleanup
+- Pose library and mirror
+- Cycles and noise
+- Safe saving of large clips plus crash recovery of the rest pose
+- Rolling backups with a Recover list
+- Unkeyed-pose guard with auto-key
+- Click-to-pick parts and multi-select
+- Attaching items to a limb
+- Two-bone IK on R15 (R6 aim only)
+- Grey stage with a stud grid
+- Rig sanity check
+- Publish checklist
+- Rebindable shortcuts with Studio conflict warnings
+- English and Turkish UI
 
 ## Roadmap
 
@@ -25,13 +49,13 @@ Everything below is planned. Nothing has shipped yet. P0 is in progress.
 ### P1 — Core animation tools
 - [ ] Editable graph editor with tangent handles, zoom and pan
 - [ ] Euler rotation mode and Euler filter
-- [ ] Tween Machine slider
+- [x] Tween Machine slider
 - [ ] Push, Relax and a spacing in-betweener
 - [ ] Dope sheet upgrades: box select, key copy/paste, duplicate, retime, stagger, ripple insert/delete, timeline zoom
-- [ ] Pose library and mirror
+- [x] Pose library and mirror
 - [ ] Animation layers (additive and override, with weight, mute and solo)
 - [ ] Curve operations: smooth, simplify, bake, clean
-- [ ] Cycles and noise modifiers
+- [x] Cycles and noise modifiers
 - [ ] Onion skin and motion path
 - [ ] Two-bone IK and FK/IK snap
 - [ ] Smart export with fewer keyframes, and better import fidelity
@@ -149,7 +173,7 @@ FroAnimator is closed source. This repository is a preview only and contains no 
 
 **Durum: Geliştirme aşamasında — henüz yayınlanmadı**
 
-FroAnimator, Roblox Studio için Motor6D rig'lerinde anahtar kare animasyonu yapan bir eklentidir. Hedef, Studio içinde Blender tarzı bir iş akışıdır: düzenlenebilir eğriler, ara kare araçları, katmanlar, poz kütüphanesi, IK, prosedürel hareket, kılıç gibi eşyaların animasyonu ve VFX tetikleyen animasyon işaretleri.
+FroAnimator, Roblox Studio için Motor6D rig'lerinde anahtar kare animasyonu yapan bir eklentidir. Hedef, Studio içinde öğrenenler ve profesyoneller için hızlı ve uygun fiyatlı bir animasyon iş akışıdır: düzenlenebilir eğriler, ara kare araçları, katmanlar, poz kütüphanesi, IK, prosedürel hareket, kılıç gibi eşyaların animasyonu ve VFX tetikleyen animasyon işaretleri.
 
 - R15 ve R6 tam destekli olacak. Özel rig'ler temel araçlarla çalışacak.
 - 11 dil planlanıyor. İngilizce varsayılan, Türkçe ilk aşamadan itibaren tam.
